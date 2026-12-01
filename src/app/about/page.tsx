@@ -29,9 +29,9 @@ const values = [
 ];
 
 const milestones = [
-  { year: "Awal", title: "Berdiri", desc: "Natha Dental Care didirikan di Jepara" },
-  { year: "2023", title: "Berkembang", desc: "Menambah tim dokter profesional" },
-  { year: "2024", title: "Rating 4.9", desc: "85+ ulasan positif di Google" },
+  { year: "2026", title: "Berdiri", desc: "Natha Dental Care didirikan di Jepara" },
+  { year: "2026", title: "Berkembang", desc: "Menambah tim dokter profesional" },
+  { year: "2026", title: "Rating 4.9", desc: "85+ ulasan positif di Google" },
   { year: "Now", title: "Terus Melayani", desc: "Siap melayani sepenuh hati" },
 ];
 
